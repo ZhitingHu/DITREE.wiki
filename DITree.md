@@ -14,3 +14,4 @@ run the following cmd to install protobuf
     make & make install
 
   * Specify `PETUUM_ROOT` in `Makefile` according to your environment
+  * Run `make all` to compile
