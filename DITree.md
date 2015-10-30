@@ -8,6 +8,8 @@
     - the src code is in `third_party/src`
     - to install
 
+d
+
         unzip protobuf-2.4.1.zip
         cd protobuf-2.4.1
         ./configure --prefix={path-to-third_party}/
