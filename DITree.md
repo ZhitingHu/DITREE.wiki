@@ -13,3 +13,4 @@ use the following cmd to install
     ./configure --prefix={path-to-third_party}/
     make & make install
 
+  * Specify `PETUUM_ROOT` in `Makefile` according to your environment
