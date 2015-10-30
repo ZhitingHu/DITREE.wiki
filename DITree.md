@@ -6,7 +6,7 @@
   * [[Install Petuum Bösen|https://github.com/petuum/bosen/wiki/Installation]]
   * Install protobuf library under `third_party/`
 
-    run the following cmd to install protobuf   
+run the following cmd to install protobuf   
 
     unzip protobuf-2.4.1.zip
     cd protobuf-2.4.1
