@@ -26,7 +26,7 @@
     - The solver (training) parameters are specified in `models/pnas/solver.prototxt`
     - Specify `snapshot_prefix` in `models/pnas/solver.prototxt` according to your setting
     - Please see `src/proto/ditree.proto` for the details of configuration
-  * Run `run script/train_pnas.sh`
+  * Run `sh script/train_pnas.sh`
 
 ## Output
 When training, the program will print like this 
@@ -46,3 +46,9 @@ Here:
   * `Tree size` is the number of nodes in the tree
   * `0: 1 2 3 22` denotes node `0` has 4 children nodes `1`, `2`, `3`, and `22` 
   * `0 (2838.62): cell:0.935766 human:0.160801 cells:0.117109 ...` is the top words of node `0`, e.g., word `cell` has probability `0.935766`; `2838.62` is the mass of node `0`.
+
+### Terminating model training
+
+The Petuum app runs in the background, and outputs its progress to standard error. If you need to terminate the app before it finishes, just run
+
+    ./scripts/kill_ditree.sh machinefiles/localserver
