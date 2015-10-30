@@ -39,7 +39,5 @@ When training, the program will print like this
     1 (0,1): 4 5 23 
     4 (1,4): 10 11 26 
     ...
-    I1029 22:56:37.928767 20828 vertex.cpp:378] 
-0 (2838.62): cell:0.935766 human:0.160801 cells:0.117109 receptor:0.0945259 line:0.0669074 surface:0.0660546 antigen:0.0574656 expression:0.0508182 cycle:0.0496692 differentiation:0.0452356 
-    I1029 22:56:37.929962 20828 vertex.cpp:378] 
-1 (3454.04): theory:0.491675 mechanism:0.360576 model:0.235688 studies:0.232075 action:0.182824 properties:0.171705 theorem:0.163404 note:0.150056 systems:0.139196 general:0.130713
+    I1029 22:56:37.928767 20828 vertex.cpp:378] 0 (2838.62): cell:0.935766 human:0.160801 cells:0.117109 receptor:0.0945259 line:0.0669074 surface:0.0660546 antigen:0.0574656 expression:0.0508182 cycle:0.0496692 differentiation:0.0452356 
+    I1029 22:56:37.929962 20828 vertex.cpp:378] 1 (3454.04): theory:0.491675 mechanism:0.360576 model:0.235688 studies:0.232075 action:0.182824 properties:0.171705 theorem:0.163404 note:0.150056 systems:0.139196 general:0.130713
