@@ -12,3 +12,5 @@
         cd protobuf-2.4.1
         ./configure --prefix={path-to-third_party}/
         make & make install
+
+ d
