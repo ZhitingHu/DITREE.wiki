@@ -15,3 +15,10 @@ run the following cmd to install protobuf
 
   * Specify `PETUUM_ROOT` in `Makefile` according to your environment
   * Run `make all` to compile
+
+## Running
+  * An example dataset is under `data/pnas`
+  * The script to run on the pnas data is `script/train_pnas.sh`
+  * The training script takes two configuration files as input
+    - The model parameters are specified in `models/pnas/model.prototxt`
+    - The solver (training) parameters are specified in `models/pnas/solver.prototxt`
