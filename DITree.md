@@ -35,11 +35,11 @@ When training, the program will print like this
     E1029 22:56:37.650256 20828 solver.cpp:914] Test,Epoch 4,Iter 69,Time 73.2449,Loglikelihood 2976.33
     I1029 22:56:37.926868 20828 solver.cpp:227] Tree size: 44
     I1029 22:56:37.927268 20828 tree.cpp:1244] 
-    0 (0,0): 1 2 3 22 
-    1 (0,1): 4 5 23 
-    4 (1,4): 10 11 26 
+    0: 1 2 3 22 
+    1: 4 5 23 
+    4: 10 11 26 
     ...
     I1029 22:56:37.928767 20828 vertex.cpp:378] 0 (2838.62): cell:0.935766 human:0.160801 cells:0.117109 receptor:0.0945259 line:0.0669074 surface:0.0660546 antigen:0.0574656 expression:0.0508182 cycle:0.0496692 differentiation:0.0452356 
     I1029 22:56:37.929962 20828 vertex.cpp:378] 1 (3454.04): theory:0.491675 mechanism:0.360576 model:0.235688 studies:0.232075 action:0.182824 properties:0.171705 theorem:0.163404 note:0.150056 systems:0.139196 general:0.130713
 
-Here `Tree size` is the number of nodes in the tree; `0 (0,0): 1 2 3 22` denotes node `0` has 4 children nodes `1`, `2`, `3`, and `22`
+Here `Tree size` is the number of nodes in the tree; `0: 1 2 3 22` denotes node `0` has 4 children nodes `1`, `2`, `3`, and `22`; `0 (2838.62): cell:0.935766 human:0.160801 cells:0.117109 ...` is the top words of node `0`, e.g., word `cell` has probability `0.935766`; `2838.62` is the mass of node `0`.
