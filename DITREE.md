@@ -1,7 +1,7 @@
 ## paper
 
 [[Large-scale Distributed Dependent Nonparametric Trees|http://jmlr.org/proceedings/papers/v37/hu15.html]]<br/>
-Zhiting Hu, Ho Qirong, Avinava Dubey, Eric Xing 
+Zhiting Hu, Ho Qirong, Avinava Dubey, Eric Xing <br/>
 Proceedings of The 32nd International Conference on Machine Learning, pp. 1651–1659, 2015
 
 ## Pre-requisites
