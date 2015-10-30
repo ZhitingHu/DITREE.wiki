@@ -28,4 +28,15 @@
     - Please see `src/proto/ditree.proto` for the details of configuration
   * Run `run script/train_pnas.sh`
 
-## 
+## Output
+When training, the program will print like this 
+
+    E1029 22:56:37.347255 20828 solver.cpp:914] Test,Epoch 4,Iter 68,Time 72.9826,Loglikelihood 3024.04
+    E1029 22:56:37.650256 20828 solver.cpp:914] Test,Epoch 4,Iter 69,Time 73.2449,Loglikelihood 2976.33
+    I1029 22:56:37.926868 20828 solver.cpp:227] Tree size: 44
+    I1029 22:56:37.927268 20828 tree.cpp:1244] 
+    0 (0,0): 1 2 3 22 
+    1 (0,1): 4 5 23 
+    4 (1,4): 10 11 26 
+    ...
+    
