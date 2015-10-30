@@ -7,7 +7,7 @@
   * Install protobuf library under `third_party/`
     - the src code is in `third_party/src`
     - to install
-
+-
 
         unzip protobuf-2.4.1.zip
         cd protobuf-2.4.1
