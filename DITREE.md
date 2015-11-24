@@ -20,7 +20,8 @@ Proceedings of The 32nd International Conference on Machine Learning, pp. 1651â€
     ./configure --prefix={path-to-third_party}/
     make & make install
 
-  * Specify `PETUUM_ROOT` in `Makefile` according to your setting
+  * Specify `PETUUM_BOSEN_ROOT` in `Makefile` according to your setting
+    - e.g., `PETUUM_BOSEN_ROOT = /home/{username}/petuum/bosen`
   * Run `make all` to compile
 
 ## Running
